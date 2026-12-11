@@ -1,8 +1,8 @@
 # frozen_string_literal: true
 
 cask "deepsleep" do
-  version "1.13.0"
-  sha256 "2e959755730d00a08fb24a21c22e21c75c783613ae58c86f2204c91788f1619d"
+  version "1.16.1"
+  sha256 "ac74e9b05367069b7a7e2a52b3b928381994795e77743e3ef6358a9c357ead85"
 
   url "https://github.com/Mofan2020/DeepSleep/releases/download/v#{version}/DeepSleep.zip"
   name "Deep Sleep"
