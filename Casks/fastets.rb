@@ -1,20 +1,20 @@
 # frozen_string_literal: true
 
 cask "fastets" do
-  version "1.0.11"
+  version "2.0.0"
 
   on_arm do
-    sha256 "ab966c628a5a590cbeb67914c2438ab7071b36bbacaa4bf74274ef8796f022e4"
+    sha256 "3d12de76b321f5949075759380cb0114df2bb79437a4141f187ff854ced4c1a4"
 
     url "https://github.com/Mofan2020/FastETS/releases/download/v#{version}/FastETS-macOS-arm64.zip"
   end
   on_intel do
-    sha256 "a333ddbe857b4b2c098e3c1368778959c7c789250e5fd525e1527c45371297e0"
+    sha256 "8b5d414b12527f71ca07e409510e0d7d07324aa46a22aba245234c7f14a9c04a"
 
     url "https://github.com/Mofan2020/FastETS/releases/download/v#{version}/FastETS-macOS-x64.zip"
   end
 
-  name "FastETS"
+  name "oh?"
   desc "Homework helper for ETS100 listening exercises"
   homepage "https://github.com/Mofan2020/FastETS"
 
@@ -25,9 +25,9 @@ cask "fastets" do
 
   depends_on :macos
 
-  app "FastETS.app"
+  app "Oh.app"
 
-  uninstall quit: "cc.fastets.app"
+  uninstall quit: "com.skyc8266.oh"
 
   caveats <<~EOS
     The app is ad-hoc signed and not notarised. macOS may ask you to allow it
